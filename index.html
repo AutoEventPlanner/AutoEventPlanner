@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoEvent Planner - Organización de Eventos Inteligente</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="Automatiza y optimiza la gestión de tus eventos corporativos con AutoEvent Planner. Libera a tu equipo creativo con inteligencia artificial.">
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- HERO SECTION -->
+  <section class="relative bg-cover bg-center h-screen" style="background-image: url('https://img.freepik.com/foto-gratis/representacion-experiencia-usuario-diseno-interfaz_94963708.htm');">
+    <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+    <div class="relative z-10 flex flex-col items-center justify-center h-full text-center px-4">
+      <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">
+        Automatiza tus Eventos. Libera tu Creatividad.
+      </h1>
+      <p class="text-xl md:text-2xl text-white mb-8 max-w-2xl">
+        Con AutoEvent Planner, personaliza eventos a gran escala sin sobrecargar a tu equipo. La IA se encarga de lo operativo.
+      </p>
+      <a href="#contacto" class="bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-full font-semibold transition">
+        Solicita una Demo
+      </a>
+    </div>
+  </section>
+
+  <!-- SOBRE LA SOLUCIÓN -->
+  <section class="py-16 px-6 max-w-6xl mx-auto">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold mb-4">¿Qué es AutoEvent Planner?</h2>
+      <p class="text-gray-600 text-lg">
+        Una plataforma inteligente que automatiza la programación, priorización y asignación de tareas para la planificación de eventos corporativos, usando IA para que tu equipo se enfoque en lo que realmente importa: la creatividad.
+      </p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-lg shadow-md">
+        <img src="https://img.freepik.com/foto-gratis/vista-frontal-mujer-verificando-resultados-negocios_6083664.htm" class="rounded mb-4" alt="Project Manager verificando tareas">
+        <h3 class="text-xl font-semibold mb-2">Priorización Inteligente</h3>
+        <p class="text-gray-600">Nuestra IA organiza las tareas según urgencia y relevancia, ahorrándote tiempo y errores.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md">
+        <img src="https://img.freepik.com/foto-gratis/empresaria-joven-sonriente-que-trabaja-estampado-azul_4858710.htm" class="rounded mb-4" alt="Gestión simplificada de eventos">
+        <h3 class="text-xl font-semibold mb-2">Gestión Simplificada</h3>
+        <p class="text-gray-600">Centraliza la comunicación con proveedores y tareas del equipo en una sola plataforma.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md">
+        <img src="https://img.freepik.com/foto-gratis/planificador-bodas-femenino-trabajando-ceremonia_38049207.htm" class="rounded mb-4" alt="Planner trabajando en evento">
+        <h3 class="text-xl font-semibold mb-2">Más tiempo para crear</h3>
+        <p class="text-gray-600">Reduce la carga operativa para que el equipo creativo pueda enfocarse en innovar y personalizar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS Y PÚBLICO -->
+  <section class="bg-gray-100 py-16 px-6">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div>
+        <img src="https://img.freepik.com/foto-gratis/jovenes-que-trabajan-documentos_1575890.htm" alt="Equipo organizando evento" class="rounded-lg shadow-lg">
+      </div>
+      <div>
+        <h2 class="text-3xl font-bold mb-4">¿A quién ayudamos?</h2>
+        <ul class="text-gray-700 list-disc pl-6 space-y-2">
+          <li>Coordinadores de eventos con múltiples proveedores.</li>
+          <li>Equipos creativos que buscan diferenciarse.</li>
+          <li>Clientes corporativos que exigen personalización y calidad.</li>
+          <li>Proveedores externos que necesitan coordinación clara y eficaz.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO DE CONTACTO -->
+  <section id="contacto" class="py-16 px-6 max-w-2xl mx-auto">
+    <h2 class="text-3xl font-bold mb-8 text-center">Contáctanos</h2>
+    <form action="https://formspree.io/f/maylpzqn" method="POST" class="bg-white p-8 rounded-lg shadow-md space-y-6">
+      <div>
+        <label for="nombre" class="block font-semibold mb-1">Nombre</label>
+        <input type="text" name="nombre" id="nombre" required class="w-full border border-gray-300 px-4 py-2 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+      <div>
+        <label for="email" class="block font-semibold mb-1">Correo electrónico</label>
+        <input type="email" name="email" id="email" required class="w-full border border-gray-300 px-4 py-2 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+      <div>
+        <label for="mensaje" class="block font-semibold mb-1">Mensaje</label>
+        <textarea name="mensaje" id="mensaje" rows="5" required class="w-full border border-gray-300 px-4 py-2 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+      </div>
+      <button type="submit" class="w-full bg-blue-500 text-white py-3 rounded-md font-semibold hover:bg-blue-600 transition">
+        Enviar mensaje
+      </button>
+    </form>
+    <p class="text-center text-sm text-gray-500 mt-4">O escríbenos directamente a <a href="mailto:gala@templetonagencia.com" class="text-blue-600 underline">gala@templetonagencia.com</a></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-white text-center py-6">
+    <p class="text-sm">&copy; 2025 AutoEvent Planner · Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
